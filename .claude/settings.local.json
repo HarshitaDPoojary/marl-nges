@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"venv_magent2\\\\Scripts\\\\python.exe\" explore_adversarial_pursuit.py)",
+      "Bash(dir:*)"
+    ]
+  }
+}
